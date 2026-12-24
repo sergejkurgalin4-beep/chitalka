@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Читалка</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="reader" id="reader">
+    <p class="chapter">Глава 1</p>
+    <h1>Таинственная находка</h1>
+    <div id="reader-text">
+      <p>Приключение начинается обычным вечером в поселении по имени Маленький Икот, где живёт Эрник Безриков, скромный и наивный местный кузнец.</p>
+      <p>Падающая звезда уронила в его сад нечто сияющее и загадочное. Наутро он обнаружил странное устройство, покрытое символами.</p>
+      <p>Аппарат включился и предложил: «Готовы ли вы к путешествию?» Эрник проглотил комок и ответил: «Я готов».</p>
+    </div>
+  </main>
+
+  <button type="button" class="arrow" id="panel-toggle" aria-label="Скрыть или показать панель">›</button>
+
+  <aside class="panel" id="panel">
+    <h2>Регистрация / вход</h2>
+    <p>Чтобы сохранить настройки</p>
+    <input class="row" type="text" placeholder="Имя" aria-label="Имя">
+    <input class="row" type="email" placeholder="Email" aria-label="Email">
+    <input class="row" type="password" placeholder="Пароль" aria-label="Пароль">
+    <button type="button" class="btn" id="login">Войти</button>
+
+    <h2>Настройки</h2>
+    <label class="row">Шрифт:
+      <select id="font">
+        <option value="Verdana, sans-serif">Verdana</option>
+        <option value="Arial, sans-serif">Arial</option>
+        <option value="Georgia, serif">Georgia</option>
+        <option value="'Times New Roman', serif">Times New Roman</option>
+      </select>
+    </label>
+    <label class="row">Размер: <input id="size" type="number" min="10" max="32" value="16"> px</label>
+    <label class="row">Цвет: <input id="color" type="color" value="#000000"></label>
+    <label class="row">Интервал: <input id="line" type="range" min="1" max="2.5" step="0.1" value="1.5"></label>
+    <div class="row">Цвет фона:
+      <button type="button" class="circle" data-bg="#ffffff" data-text="#000000" style="background:#ffffff" aria-label="Белый"></button>
+      <button type="button" class="circle" data-bg="#fde8c8" data-text="#000000" style="background:#fde8c8" aria-label="Бежевый"></button>
+      <button type="button" class="circle" data-bg="#808080" data-text="#ffffff" style="background:#808080" aria-label="Серый"></button>
+      <button type="button" class="circle" data-bg="#000000" data-text="#ffffff" style="background:#000000" aria-label="Чёрный"></button>
+    </div>
+  </aside>
+
+  <div class="popup" id="popup">
+    <div class="popup-box">
+      <p>Вы вошли. Настройки можно сохранить.</p>
+      <button type="button" class="btn" id="popup-close">Закрыть</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
